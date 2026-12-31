@@ -1,6 +1,6 @@
-# Pocket Arabic: privacy policy
+# Learn Arabic - Smart Fluency: privacy policy
 
-The public privacy policy of **Pocket Arabic** (`com.ora.afl`, "Pocket Arabic for Non-Natives" on Google Play), the app that
+The public privacy policy of **Learn Arabic - Smart Fluency** (`com.ora.afl`), the app that
 teaches Arabic to non-native speakers, in English and Arabic, served by GitHub Pages:
 
 **https://aoraoraor.github.io/pocketafl-privacy-policy/**
