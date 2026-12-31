@@ -212,18 +212,22 @@
 
   <section class="card" id="s2">
     <h2><span class="n">٢.</span><span data-l="ar">البيانات المحفوظة على جهازك</span><span data-l="en">Data stored on your device</span></h2>
-    <p data-l="ar">ليُكمل التطبيق عمله، يحفظ ما يلي <b>على جهازك</b>. لا يصلنا شيء منه، باستثناء رموز الدروس والإعدادات العامة التي تُحسب ضمن إحصاءات الاستخدام الموصوفة في القسم ٣:</p>
-    <p data-l="en">So the app can work, it keeps the following <b>on your device</b>. None of it is sent to us, except lesson codes and general settings counted in the usage statistics described in section 3:</p>
+    <p data-l="ar">ليُكمل التطبيق عمله، يحفظ ما يلي <b>على جهازك</b>. لا يصلنا شيء منه، باستثناء ما يُحسب ضمن إحصاءات الاستخدام الموصوفة في القسم ٣: رموز الدروس، والإعدادات العامة، وهدفك من التعلّم، واللهجة، والدورات التي أضفتها:</p>
+    <p data-l="en">So the app can work, it keeps the following <b>on your device</b>. None of it is sent to us, except what the usage statistics described in section 3 count: lesson codes, general settings, your learning goal, your dialect and the courses you added:</p>
     <ul data-l="ar">
       <li>الاسم أو اللقب الذي تختاره (اختياري) ولون الصورة الرمزية.</li>
       <li>تقدّمك في الدروس والتدريب، والنقاط والنجوم وسلسلة الأيام، والمراجعات.</li>
       <li>إعداداتك: لغة التطبيق، والمظهر، والأصوات والحركة، ووقت التذكير اليومي.</li>
+      <li>شكل شخصيتك، والدورات التي تضيفها إلى «دوراتي»، وهدفك من التعلّم، واللهجة العربية التي اخترتها.</li>
+      <li>آخر تسجيل لصوتك، ويُحفظ مؤقتًا (القسم ٥).</li>
       <li>حالة اشتراكك كما أبلغ عنها Google Play.</li>
     </ul>
     <ul data-l="en">
       <li>The name or nickname you choose (optional) and your avatar colour.</li>
       <li>Your lesson and practice progress, points, stars and streak, and review items.</li>
       <li>Your settings: app language, theme, sound and motion, and daily reminder time.</li>
+      <li>Your character's look, the courses you add to «My courses», your learning goal and your chosen Arabic dialect.</li>
+      <li>Your last voice recording, kept temporarily (section 5).</li>
       <li>Your subscription status as reported by Google Play.</li>
     </ul>
     <p data-l="ar">إجاباتك في التمارين تُستخدم داخل التطبيق لتصحيحها وجدولة المراجعة، ولا تغادر جهازك.</p>
@@ -238,7 +242,7 @@
       <table data-l="ar">
         <thead><tr><th>ما يُرسَل</th><th>أمثلة</th></tr></thead>
         <tbody>
-          <tr><td>أحداث الاستخدام داخل التطبيق</td><td>فتح شاشة، بدء درس أو إنهاؤه أو إعادته (برمز الدرس)، إكمال خطوات الإعداد الأولى، تغيير إعداد.</td></tr>
+          <tr><td>أحداث الاستخدام داخل التطبيق</td><td>فتح شاشة، بدء درس أو إنهاؤه أو إعادته (برمز الدرس)، إكمال خطوات الإعداد الأولى، تغيير إعداد، الدورة المستخدمة، إضافة دورة أو إزالتها، هدف التعلّم المختار، اللهجة المختارة، فتح درس مقفل، بلوغ عدد معيّن من الدروس أو الأيام المتتالية، نتيجة التدريب (عدد الإجابات الصحيحة والنقاط)، فتح كتاب مطبوع أو مسح رمزه، فتح متجر كتب، فتح زر التقييم.</td></tr>
           <tr><td>الإعدادات العامة</td><td>لغة التطبيق، المظهر، تشغيل الأصوات أو الحركة أو التذكير ووقته.</td></tr>
           <tr><td>خطوات الاشتراك</td><td>فتح صفحة الاشتراك، اختيار خطة شهرية أو سنوية، نجاح الشراء أو إلغاؤه أو استعادته (دون أي بيانات دفع).</td></tr>
           <tr><td>معلومات تقنية تجمعها Firebase تلقائيًا</td><td>معرّف عشوائي لنسخة التطبيق على الجهاز (ليس معرّفًا إعلانيًا)، طراز الجهاز ونظامه، إصدار التطبيق، اللغة، والمنطقة التقريبية (البلد/المدينة) المستنتجة من عنوان IP. لا تحتفظ Google Analytics بعنوان IP نفسه.</td></tr>
@@ -247,15 +251,15 @@
       <table data-l="en">
         <thead><tr><th>What is sent</th><th>Examples</th></tr></thead>
         <tbody>
-          <tr><td>In-app usage events</td><td>A screen opened; a lesson started, finished or restarted (with the lesson code); first-run setup steps completed; a setting changed.</td></tr>
+          <tr><td>In-app usage events</td><td>A screen opened; a lesson started, finished or restarted (with the lesson code); first-run setup steps completed; a setting changed; the course in use; a course added or removed; the learning goal chosen; the dialect chosen; a locked lesson opened; a lesson or streak milestone reached; a practice result (number correct and points); a printed book opened or its code scanned; a book shop opened; the rating button opened.</td></tr>
           <tr><td>General settings</td><td>App language, theme, whether sounds, motion and the reminder are on, and the reminder time.</td></tr>
           <tr><td>Subscription steps</td><td>The subscription page opened, a monthly or yearly plan selected, a purchase completed, cancelled or restored (no payment details).</td></tr>
           <tr><td>Technical information Firebase collects automatically</td><td>A random app-instance identifier (not an advertising ID), device model and OS version, app version, language, and approximate region (country/city) derived from the IP address. Google Analytics does not store the IP address itself.</td></tr>
         </tbody>
       </table>
     </div>
-    <p data-l="ar"><b>لا تُرسَل أبدًا</b>: الاسم أو اللقب، إجابات التمارين، نصوص البحث، إجابات بوابة الوالدين، رموز الشراء أو بيانات الدفع. ولم نُفعّل المعرّف الإعلاني، ولا تخصيص الإعلانات، ولا Google Signals.</p>
-    <p data-l="en"><b>Never sent</b>: your name or nickname, exercise answers, searches, parental-gate answers, purchase tokens or payment details. The advertising ID, ad personalisation and Google Signals are all turned off.</p>
+    <p data-l="ar"><b>لا تُرسَل أبدًا</b>: الاسم أو اللقب، إجابات التمارين، نصوص البحث، صوتك، رموز الشراء أو بيانات الدفع. ولم نُفعّل المعرّف الإعلاني، ولا تخصيص الإعلانات، ولا Google Signals.</p>
+    <p data-l="en"><b>Never sent</b>: your name or nickname, exercise answers, searches, your voice, purchase tokens or payment details. The advertising ID, ad personalisation and Google Signals are all turned off.</p>
     <p data-l="ar">تعالج Google هذه البيانات نيابةً عنّا وفق <a href="https://policies.google.com/privacy" rel="noopener">سياسة خصوصية Google</a> و<a href="https://firebase.google.com/support/privacy" rel="noopener">شروط الخصوصية في Firebase</a>.</p>
     <p data-l="en">Google processes this data on our behalf under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy terms</a>.</p>
   </section>
@@ -284,10 +288,12 @@
     <p data-l="en"><b>What the server keeps</b>: the install code and the two public keys, the purchase fingerprint, the subscription's status, plan and end date, the phone's integrity level as reported by Google's check (for example, strong or basic), a watermark code (see below), short-lived counters that limit how fast lessons can be downloaded, unusual events (for example, a refused request) and a list of blocked installs or subscriptions. Weekly summaries used to spot abuse contain only fingerprints, never tokens or other details.</p>
     <p data-l="ar"><b>العلامة المائية</b>: يحمل كل درس مُنزَّل علامة غير مرئية مرتبطة بالتثبيت. إذا نُسخت الدروس ونُشرت خارج التطبيق، تتيح لنا هذه العلامة معرفة التثبيت والاشتراك اللذين نُسخت منهما، وقد نحظرهما. ولا تكشف العلامة عن هويتك.</p>
     <p data-l="en"><b>Watermark</b>: every downloaded lesson carries an invisible mark linked to the install. If lessons are copied and shared outside the app, the mark lets us find the install and subscription they came from, and we may block them. The mark does not reveal who you are.</p>
-    <p data-l="ar">لا يتلقّى الخادم اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا المعرّف الإعلاني ولا إجاباتك في الدروس. يُستخدم عنوان شبكتك لحظيًا فقط لمنع إساءة الاستخدام ولا يُخزَّن. تُخزَّن الدروس المُنزّلة مشفّرة على هاتفك. وإذا لم تشترك، فلا يتصل التطبيق بخادم الدروس إطلاقًا.</p>
-    <p data-l="en">The server never receives your name, email address, phone number, advertising ID or your answers in lessons. Your network address is used only for a moment to stop abuse and is not stored. Downloaded lessons are stored encrypted on your phone. If you do not subscribe, the app never contacts the lesson server.</p>
-    <p data-l="ar">الشراء وإدارة الاشتراك وفتح أي رابط خارجي محمية ببوابة للوالدين، حتى لا يقوم بها الطفل وحده.</p>
-    <p data-l="en">Buying, managing a subscription and opening any outside link are protected by a parental gate, so a child cannot do them alone.</p>
+    <p data-l="ar">لا يتلقّى الخادم اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا المعرّف الإعلاني ولا إجاباتك في الدروس. يُستخدم عنوان شبكتك لحظيًا فقط لمنع إساءة الاستخدام ولا يُخزَّن. تُخزَّن الدروس المُنزّلة مشفّرة على هاتفك.</p>
+    <p data-l="en">The server never receives your name, email address, phone number, advertising ID or your answers in lessons. Your network address is used only for a moment to stop abuse and is not stored. Downloaded lessons are stored encrypted on your phone.</p>
+    <p data-l="ar">ويطلب التطبيق من هذا الخادم أيضًا، لدى جميع المستخدمين، قائمة الدروس، وتحديثات الدروس المجانية، وصفحات الكتب المطبوعة، ومعلومات عن كتبنا. لا تحمل هذه الطلبات إلا لغة التطبيق وتفاصيل تقنية مثل إصدار المحتوى؛ بلا اسم ولا رمز تثبيت ولا معلومات شراء. وكأي موقع، يرى الخادم عنوان شبكتك أثناء الرد؛ ويُستخدم لحظيًا فقط لمنع إساءة الاستخدام ولا يُخزَّن. وعند طلب معلومات كتبنا، يخبر الخادم التطبيق بالبلد الذي جاء منه الطلب ليعرض المتجر المناسب، ولا يحفظ الخادم هذا البلد.</p>
+    <p data-l="en">Everyone's app also asks this server for the list of lessons, updated free lessons, the printed books' pages and information about our books. These requests carry only the app language and technical details such as the content version; no name, no install code and no purchase information. As with any website, the server sees your network address while answering; it is used only for a moment to stop abuse and is not stored. When the app asks about our books, the server tells it which country the request came from, so that it can show the right shop; our server does not store the country.</p>
+    <p data-l="ar">تتم كل عمليات الشراء عبر Google Play، حيث يستطيع الوالدان طلب كلمة مرور أو موافقتهما على كل عملية شراء.</p>
+    <p data-l="en">All purchases go through Google Play, where parents can require a password or their approval for every purchase.</p>
   </section>
 
   <section class="card" id="s5">
@@ -295,16 +301,22 @@
     <ul data-l="ar">
       <li><b>الإشعارات</b>: إذا فعّلت التذكير اليومي، يطلب التطبيق إذن الإشعارات ويجدول التذكير على جهازك. لا يُرسَل أي شيء من خادم؛ ويمكنك إيقافه من الإعدادات في أي وقت.</li>
       <li><b>التشغيل بعد إعادة التشغيل</b>: ليبقى التذكير في موعده بعد إعادة تشغيل الهاتف.</li>
-      <li><b>الإنترنت</b>: لإحصاءات الاستخدام وGoogle Play، وللمشتركين لتنزيل الدروس المميزة من خادم الدروس (القسم ٤).</li>
-      <li><b>الميكروفون</b>: يُطلب فقط حين تضغط 🎤 في تمرين نطق، لتتحقّق هل قلت الكلمات. يحوّل التعرّف على الكلام في هاتفك ما تقوله إلى نص، ويقارنه التطبيق بالجملة على جهازك ثم يحذفه. لا يسجّل التطبيق صوتك ولا يحفظه ولا يرسله إلينا. بحسب هاتفك قد تعالج خدمة التعرّف على الكلام في Android (غالبًا من Google) الصوتَ على الجهاز أو على خوادمها وفق سياستها. يمكنك رفض الإذن أو سحبه في أي وقت؛ وتبقى التمارين متاحة بزر «قلتُها».</li>
+      <li><b>الإنترنت</b>: لإحصاءات الاستخدام وGoogle Play، ولتنزيل قائمة الدروس وتحديثاتها وصفحات الكتب المطبوعة لجميع المستخدمين، والدروس المميزة للمشتركين، من خادم الدروس (القسم ٤). وقد يتصل التطبيق أيضًا بعنوان من Google ليتأكد فقط من وجود اتصال بالإنترنت.</li>
+      <li><b>تلاوات القرآن</b>: يشغّل التطبيق تلاوات القرآن مباشرةً من موقع EveryAyah (everyayah.com)، فيرى الموقع عنوان شبكتك عند الاستماع. ولا نرسل إليه أي شيء آخر.</li>
+      <li><b>GitHub Pages</b>: يقرأ التطبيق منها قائمة تطبيقاتنا الأخرى، وتُفتح منها هذه السياسة.</li>
+      <li><b>الميكروفون</b>: يُطلب فقط حين تضغط 🎤 في تمرين نطق. يسجّل التطبيق ما تقوله لتسمعه وتقارنه بالأصل. يبقى التسجيل في التخزين المؤقت للتطبيق على هاتفك، ولا يُرسَل إلينا أبدًا. يحتفظ به التطبيق للاستماع فقط، ويحذفه عادةً عندما تسجّل من جديد أو تغلق التطبيق. وإذا أُغلق التطبيق فجأة، فقد يبقى التسجيل في التخزين المؤقت حتى تمسحه. ولعرض الكلمات التي سمعها، يمرّر التطبيق التسجيل إلى خدمة التعرّف على الكلام في هاتفك (غالبًا من Google)، وقد تعالجه على الهاتف أو على خوادمها وفق سياسة الخصوصية الخاصة بها. النطق اختياري: يمكنك رفض الإذن أو سحبه في أي وقت والمتابعة بزر «قلتُها».</li>
       <li><b>الصوت العربي في هاتفك</b>: الجمل التي ليس لها تسجيل قد يقرؤها صوت النطق العربي المثبّت في هاتفك؛ لا يُرسَل منها شيء إلينا.</li>
+      <li><b>ماسح الرموز من Google</b>: عند مسح رمز QR في كتاب مطبوع، تفتح خدمات Google Play الكاميرا وتعطي التطبيق الرمز فقط. ليس لدى التطبيق إذن الكاميرا، ولا تصل إليه أي صورة.</li>
     </ul>
     <ul data-l="en">
       <li><b>Notifications</b>: if you turn on the daily reminder, the app asks for notification permission and schedules the reminder on your device. Nothing is pushed from a server, and you can turn it off in Settings at any time.</li>
       <li><b>Run at start-up</b>: so the reminder keeps its time after the phone restarts.</li>
-      <li><b>Internet</b>: for usage statistics and Google Play, and for subscribers to download premium lessons from our lesson server (section 4).</li>
-      <li><b>Microphone</b>: asked only when you tap 🎤 in a speaking exercise, to check that you said the words. Your phone's speech recognition turns what you say into text; the app compares it with the sentence on your device and then discards it. The app never records, stores or sends your voice to us. Depending on your phone, Android's speech recognition service (often Google's) may process the audio on the device or on its own servers under its own policy. You can refuse or withdraw the permission at any time; the exercises still work with «I said it».</li>
+      <li><b>Internet</b>: for usage statistics and Google Play, and to download from our lesson server (section 4) the list of lessons, their updates and the printed books' pages for everyone, and premium lessons for subscribers. The app may also contact a Google address only to check that there is an internet connection.</li>
+      <li><b>Quran recitations</b>: the app plays Quran recitations directly from the EveryAyah site (everyayah.com), so it sees your network address when you listen. We send it nothing else.</li>
+      <li><b>GitHub Pages</b>: the app reads the list of our other apps, and opens this policy, from there.</li>
+      <li><b>Microphone</b>: asked only when you tap 🎤 in a speaking exercise. The app records what you say so you can play it back and compare it with the original. The recording is kept in the app's temporary storage on your phone and is never sent to us. The app keeps it only for playback and normally deletes it when you record again or close the app. If the app closes unexpectedly, it may stay in temporary storage until you clear it. To show you the words it heard, the app passes the recording to your phone's speech recognition (often Google's), which may process it on the phone or on its own servers under its own privacy policy. Speaking is optional: you can refuse or withdraw the permission at any time and continue with «I said it».</li>
       <li><b>Your phone's Arabic voice</b>: sentences that have no recording may be read by the Arabic text-to-speech voice installed on your phone; nothing from it is sent to us.</li>
+      <li><b>Google's code scanner</b>: when you scan a printed book's QR code, Google Play services opens the camera and gives the app only the code. The app has no camera permission and never receives a picture.</li>
     </ul>
     <p data-l="ar">لا يطلب التطبيق الوصول إلى الكاميرا أو جهات الاتصال أو الصور أو الموقع.</p>
     <p data-l="en">The app does not ask for the camera, contacts, photos or location.</p>
@@ -320,13 +332,15 @@
     <h2><span class="n">٧.</span><span data-l="ar">ما لا نجمعه أبدًا</span><span data-l="en">What we never collect</span></h2>
     <ul data-l="ar">
       <li>الاسم الحقيقي الكامل، أو البريد الإلكتروني، أو رقم الهاتف، أو العنوان.</li>
-      <li>الموقع الدقيق (GPS)، أو جهات الاتصال، أو الصور، أو التسجيلات الصوتية.</li>
+      <li>الموقع الدقيق (GPS)، أو جهات الاتصال، أو الصور.</li>
+      <li>صوتك: تبقى التسجيلات على هاتفك ولا تصل إلينا أبدًا.</li>
       <li>المعرّف الإعلاني، أو أي بيانات لأغراض الإعلانات أو التتبّع عبر التطبيقات.</li>
       <li>بيانات البطاقات أو الدفع.</li>
     </ul>
     <ul data-l="en">
       <li>Full real name, email address, phone number or postal address.</li>
-      <li>Precise (GPS) location, contacts, photos or voice recordings.</li>
+      <li>Precise (GPS) location, contacts or photos.</li>
+      <li>Your voice: recordings stay on your phone and never reach us.</li>
       <li>The advertising ID, or any data for advertising or cross-app tracking.</li>
       <li>Card or payment details.</li>
     </ul>
@@ -340,14 +354,14 @@
       <li>لا إعلانات، ولا معرّف إعلاني، ولا مشاركة بيانات لأغراض إعلانية.</li>
       <li>لا حسابات ولا محادثات ولا أي طريقة يتواصل بها الطفل مع الغرباء.</li>
       <li>لا نطلب من الطفل معلومات شخصية؛ والاسم أو اللقب اختياري ويبقى على الجهاز.</li>
-      <li>الشراء والروابط الخارجية خلف بوابة للوالدين.</li>
+      <li>يتم الشراء عبر Google Play، حيث يستطيع الوالدان طلب كلمة مرور أو موافقتهما على كل عملية شراء.</li>
       <li>إحصاءات الاستخدام محصورة في ما هو موصوف في القسم ٣، لتحسين التطبيق فقط.</li>
     </ul>
     <ul data-l="en">
       <li>No ads, no advertising ID, and no data sharing for advertising.</li>
       <li>No accounts, no chat, and no way for a child to contact strangers.</li>
       <li>We do not ask a child for personal information; the name or nickname is optional and stays on the device.</li>
-      <li>Purchases and outside links are behind a parental gate.</li>
+      <li>Purchases go through Google Play, where parents can require a password or their approval for every purchase.</li>
       <li>Usage statistics are limited to what section 3 describes, and used only to improve the app.</li>
     </ul>
     <p data-l="ar">إذا كنت وليّ أمر وتريد حذف أي بيانات تتعلّق بطفلك، راسلنا (القسم ١٣) وسنستجيب بسرعة.</p>
@@ -361,13 +375,21 @@
     <ul data-l="ar">
       <li><b>Google (Firebase)</b>: معالجة إحصاءات الاستخدام نيابةً عنّا.</li>
       <li><b>Google Play</b>: الشراء والفوترة وإدارة الاشتراك، وفحص سلامة الجهاز (Play Integrity) للمشتركين.</li>
-      <li><b>Cloudflare</b>: يستضيف خادم الدروس المميزة نيابةً عنّا (القسم ٤).</li>
+      <li><b>Cloudflare</b>: يستضيف خادم الدروس نيابةً عنّا (القسم ٤)، ويتصل به التطبيق لدى جميع المستخدمين.</li>
+      <li><b>خدمة التعرّف على الكلام في هاتفك</b> (غالبًا من Google): تتلقّى تسجيل صوتك إذا استخدمت الميكروفون (القسم ٥).</li>
+      <li><b>EveryAyah</b>: يرى عنوان شبكتك عندما تستمع إلى تلاوات القرآن منه.</li>
+      <li><b>GitHub Pages</b>: يستضيف قائمة تطبيقاتنا الأخرى وهذه السياسة، ويرى عنوان شبكتك عند فتحهما.</li>
+      <li><b>ماسح الرموز من Google</b>: يقرأ رمز QR في الكتاب المطبوع ويعطي التطبيق الرمز فقط (القسم ٥).</li>
       <li><b>الجهات المختصة</b>: فقط إذا ألزمنا القانون بذلك.</li>
     </ul>
     <ul data-l="en">
       <li><b>Google (Firebase)</b>: processes usage statistics on our behalf.</li>
       <li><b>Google Play</b>: purchases, billing and subscription management, and the device integrity check (Play Integrity) for subscribers.</li>
-      <li><b>Cloudflare</b>: hosts our premium lesson server on our behalf (section 4).</li>
+      <li><b>Cloudflare</b>: hosts our lesson server on our behalf (section 4); everyone's app contacts it.</li>
+      <li><b>Your phone's speech recognition</b> (often Google's): receives your voice recording if you use the microphone (section 5).</li>
+      <li><b>EveryAyah</b>: sees your network address when you listen to Quran recitations from it.</li>
+      <li><b>GitHub Pages</b>: hosts the list of our other apps and this policy, and sees your network address when they are opened.</li>
+      <li><b>Google's code scanner</b>: reads a printed book's QR code and gives the app only the code (section 5).</li>
       <li><b>Authorities</b>: only when the law requires it.</li>
     </ul>
     <p data-l="ar">قد تُعالَج البيانات على خوادم Google أو Cloudflare خارج بلدك، مع ضمانات الحماية التي توفّرها كل منهما.</p>
